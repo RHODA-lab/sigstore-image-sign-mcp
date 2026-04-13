@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "sigstore-tas": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/Users/veshanka/Documents/DEMOS/CLAUDE/SIGSTORE/mcp-server",
+        "run",
+        "python",
+        "-m",
+        "sigstore_mcp.server"
+      ]
+    }
+  }
+}
